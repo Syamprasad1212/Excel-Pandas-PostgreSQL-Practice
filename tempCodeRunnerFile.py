@@ -1,0 +1,1 @@
+print("Find Invalid using flitering",df[df["Quantity"]<=0])
